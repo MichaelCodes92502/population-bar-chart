@@ -8,9 +8,6 @@ using namespace std;
 int main() {
     string filename, townName;
     
-    // Ask for the filename
-    cout << "Enter the name of the data file: ";
-    getline(cin, filename);
     
     // Open the file
     ifstream inFile(filename);
