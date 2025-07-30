@@ -28,7 +28,6 @@ int main() {
     cout << "(each * represents 1000 people)" << endl;
     
     const int startYear = 1900;
-    const int endYear = 2000;
     const int interval = 10; // Assuming 10-year intervals
     int population;
     int yearOffset = 0;
